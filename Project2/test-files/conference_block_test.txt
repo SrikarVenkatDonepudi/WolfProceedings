@@ -1,0 +1,5 @@
+Wolf Block Test
+# +++
+*Paper|Amy|Logic in Practice|15
+*Panel|Ben|Next Steps of AI
+*LightningTalk|Chris|Tips For Java
